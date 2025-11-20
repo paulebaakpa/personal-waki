@@ -1,0 +1,89 @@
+index.html
+style.css
+scripts/
+icon.png
+
+
+body{
+    background: yellow;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    color: #222;
+    line-height: 1.6;
+}
+header{
+    background: gray;
+    padding: 15px 0;
+    color: white;
+    text-align: center;
+}
+nav{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+.logo img {
+    width: 40px;
+    margin-right: 10px;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    padding: 0;
+}
+.nav-links li {
+    margin-left: 20px;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+.nav-links a:hover{
+    opacity: 0.7;
+}
+.container{
+    width: 85%;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.skills {
+    list-style: square;
+    margin-left: 20px;
+}
+footer{
+    background: #1e1e1e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+@media (max-width: 768px) {
+    nav{
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav-links{
+        flex-direction: column;
+        padding: 0;
+    }
+    .nav-links li {
+        margin: 10px 0;
+    }
+    .container{
+        width: 90%;
+    }
+    
+}
